@@ -1,91 +1,91 @@
 # Simpltask
 
-[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/Simpltask-Releases?label=Последняя%20версия)](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/Simpltask-Releases/total?label=Загрузки)](https://github.com/AdamAnomatik/Simpltask-Releases/releases)
-[![Windows](https://img.shields.io/badge/Платформа-Windows-0078D4)](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/Simpltask-Releases?label=Latest%20Release)](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/Simpltask-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/Simpltask-Releases/releases)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)
 
-**Русский** · [English](README.en.md)
+**English** · [Русский](README.ru.md)
 
 <p align="center">
-  <img src="simpltask-preview.png" alt="Предварительный просмотр Simpltask" width="1000">
+  <img src="simpltask-preview-en.png" alt="Simpltask preview" width="1000">
 </p>
 
-**Simpltask** — компактная Windows-утилита для быстрого доступа к часто используемым файлам и папкам прямо с панели задач.
+**Simpltask** is a compact Windows utility that provides quick access to frequently used files and folders directly from the taskbar.
 
-## Возможности
+## Features
 
-- Быстрый доступ к файлам и папкам из компактного Launcher.
-- Добавление элементов через Simpltask Manager.
-- Перетаскивание файлов и папок мышью.
-- Изменение порядка элементов.
-- Глобальная настраиваемая горячая клавиша.
-- Светлая, тёмная и системная темы.
-- Настройка прозрачности Launcher, Manager и окна настроек.
-- Выбор языка интерфейса: **Системный**, **Русский** или **English**.
-- Поддержка нескольких мониторов.
-- Сохранение списка элементов и пользовательских настроек между обновлениями.
+- Quick access to files and folders from a compact Launcher.
+- Add and manage items through Simpltask Manager.
+- Drag and drop files and folders.
+- Reorder items.
+- Configurable global hotkey.
+- Light, dark, and system themes.
+- Adjustable transparency for Launcher, Manager, and Settings.
+- Interface language selection: **System**, **Русский**, or **English**.
+- Multi-monitor support.
+- Your item list and preferences are preserved between updates.
 
-## Скачать
+## Download
 
-Последняя стабильная версия доступна в разделе **Releases**.
+The latest stable version is available in **Releases**.
 
-➡️ **[Скачать последнюю версию Simpltask](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)**
+➡️ **[Download the latest version of Simpltask](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)**
 
-### Что скачать
+### Files
 
-- `Simpltask-Setup-x.y.z.exe` — установщик приложения.
-- `Simpltask-Setup-x.y.z.sha256.txt` — контрольная сумма SHA-256 для проверки загруженного файла.
+- `Simpltask-Setup-x.y.z.exe` — application installer.
+- `Simpltask-Setup-x.y.z.sha256.txt` — SHA-256 checksum for verifying the downloaded file.
 
-## Системные требования
+## System requirements
 
-- 64-разрядная Windows 11.
-- Закрепление приложения на панели задач выполняется один раз после установки.
+- 64-bit Windows 11.
+- The application only needs to be pinned to the taskbar once after installation.
 
-## Установка
+## Installation
 
-1. Скачайте последний файл `Simpltask-Setup-x.y.z.exe`.
-2. Запустите установщик.
-3. После первого запуска закрепите Simpltask на панели задач.
-4. Нажмите закреплённый значок, чтобы открыть Launcher.
+1. Download the latest `Simpltask-Setup-x.y.z.exe`.
+2. Run the installer.
+3. After the first launch, pin Simpltask to the taskbar.
+4. Click the pinned icon to open the Launcher.
 
-## Обновление
+## Updating
 
-Новый установщик можно запускать поверх предыдущей версии.
+Run the new installer over the previous version.
 
-Список элементов и пользовательские настройки сохраняются.
+Your item list and user settings are preserved.
 
-## Где хранятся данные
+## Data location
 
-Пользовательские данные хранятся локально:
+User data is stored locally:
 
 ```text
 %LOCALAPPDATA%\Simpltask
 ```
 
-Simpltask не требует учётной записи и не отправляет список ваших файлов и папок на удалённый сервер.
+Simpltask does not require an account and does not upload your file or folder list to a remote server.
 
-## Проверка SHA-256
+## Verify SHA-256
 
-После загрузки установщика можно проверить его контрольную сумму в PowerShell:
+You can verify the installer checksum in PowerShell:
 
 ```powershell
 Get-FileHash .\Simpltask-Setup-x.y.z.exe -Algorithm SHA256
 ```
 
-Полученное значение должно совпадать с опубликованным файлом `Simpltask-Setup-x.y.z.sha256.txt`.
+The result must match the value published in `Simpltask-Setup-x.y.z.sha256.txt`.
 
-## Сообщить об ошибке
+## Report an issue
 
-Обнаружили проблему или хотите предложить улучшение?
+Found a bug or have a suggestion?
 
-➡️ **[Создать обращение](https://github.com/AdamAnomatik/Simpltask-Releases/issues/new/choose)**
+➡️ **[Open an issue](https://github.com/AdamAnomatik/Simpltask-Releases/issues/new/choose)**
 
-При описании ошибки укажите:
+Please include:
 
-- версию Simpltask;
-- версию Windows;
-- шаги для воспроизведения;
-- скриншот, если он помогает понять проблему.
+- your Simpltask version;
+- your Windows version;
+- steps to reproduce the issue;
+- a screenshot when it helps explain the problem.
 
 ![Language](https://img.shields.io/badge/Language-C%23-512BD4?logo=csharp&logoColor=white)
 ![Framework](https://img.shields.io/badge/Framework-.NET-512BD4?logo=dotnet&logoColor=white)

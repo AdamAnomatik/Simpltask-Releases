@@ -4,10 +4,10 @@
 [![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/Simpltask-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/Simpltask-Releases/releases)
 [![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/Simpltask-Releases/releases/latest)
 
-[Русский](README.md) · **English**
+**English** · [Русский](README.ru.md)
 
 <p align="center">
-  <img src="simpltask-preview.png" alt="Simpltask preview" width="1000">
+  <img src="simpltask-preview-en.png" alt="Simpltask preview" width="1000">
 </p>
 
 **Simpltask** is a compact Windows utility that provides quick access to frequently used files and folders directly from the taskbar.
